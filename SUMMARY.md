@@ -22,13 +22,13 @@ Clean marks a line as damaged when it jumps more than 1.7 times as far from its 
 
 ## III. Results on Nanosurf's scans
 
-On untouched scans, 92 to 96% of the image power is surface for features larger than 20 nm, while below about 6 nm it is mostly noise (Fig. 1b). In height, surface is 0.17 to 0.21 nm rms and noise 0.04 to 0.06 nm rms. Surface and noise are equal at about 5.5 nm for Bob and Diana and about 7 nm for Albert and Clara. This size marks where surface detail ends and noise begins in these scans.
+On untouched scans, 92 to 96% of the image power is surface for features larger than 20 nm, while below about 6 nm it is mostly noise (Fig. 1a, b). In height, surface is 0.17 to 0.21 nm rms and noise 0.04 to 0.06 nm rms. Surface and noise are equal at about 5.5 nm for Bob and Diana and about 7 nm for Albert and Clara. This size marks where surface detail ends and noise begins in these scans.
 
-![Scores on Nanosurf's scans](figures/1_nanosurf_scores.png)
+![Surface and noise in Nanosurf's scans](figures/1_nanosurf_scores.png)
 
-*Fig. 1. Scores on Nanosurf's 40 untouched scans. (a) Q of every scan in measurement order, per probe. (b) Share of image power that is surface (present in both passes) versus feature size; dashed line, half surface and half noise. (c) Detail of one scan versus its agreement with a later scan of the same spot, 33 pairs; dashed line, identity.*
+*Fig. 1. Nanosurf's 40 untouched scans. (a) Forward pass, backward pass and their difference for one scan (Diana), 280 nm wide, same grey scale; the delay between passes was removed first. The surface cancels and noise of 0.05 nm rms per pass remains. (b) Share of image power that is surface (present in both passes) versus feature size; dashed line, half surface and half noise. (c) Detail of one scan versus its agreement with a later scan of the same spot, 33 pairs; dashed line, identity.*
 
-Q is steady over time within each probe (Fig. 1a): 0.81-0.86 for Albert, 0.88-0.90 for Bob, 0.81-0.85 for Clara and 0.90-0.91 for Diana, and no scan raised a warning. Blur is 28 nm for Albert, 22-24 nm for Bob, 11-12 nm for Clara and 8-9 nm for Diana. Sharpness does not fall steadily for any probe, so no tip wore out during the dataset. One scan with Match 0.93, Detail 0.89 and Clean 1.00 gives Q = √(0.93 × 0.89) × 1.00 = 0.91.
+Q is steady over time within each probe: 0.81-0.86 for Albert, 0.88-0.90 for Bob, 0.81-0.85 for Clara and 0.90-0.91 for Diana, and no scan raised a warning. Blur is 28 nm for Albert, 22-24 nm for Bob, 11-12 nm for Clara and 8-9 nm for Diana. Sharpness does not fall steadily for any probe, so no tip wore out during the dataset. One scan with Match 0.93, Detail 0.89 and Clean 1.00 gives Q = √(0.93 × 0.89) × 1.00 = 0.91.
 
 For 33 pairs of scans of the same spot (Fig. 1c), Detail from the earlier scan's two passes predicted its agreement with the later scan (mean 0.85 predicted, 0.83 seen, correlation 0.93 across pairs). A later scan has new noise but the same surface, so this checks Detail without simulation.
 
